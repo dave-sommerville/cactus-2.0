@@ -37,7 +37,7 @@ const SplashPage = () => {
         </p>
       </div>
       <img src={otherShows} className="other-shows"/> */}
-    <p>Cactus Theartre Co is excited to be sharing the stage with Tara Players.</p>
+    <p>Cactus Theatre Co is excited to be sharing the stage with Tara Players.</p>
     </div>
   );
 };
