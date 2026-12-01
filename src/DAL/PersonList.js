@@ -36,7 +36,7 @@ import kristAustin from '../media/Captain_B/Cast/Krista_Austin.jpg';
 import devonHemmetCap from '../media/Captain_B/Cast/Devon_J_Hemmett.jpg';
 import georgeMcRobb from '../media/Captain_B/Cast/George_McRobb.jpg';
 import warrenNightingale from '../media/Captain_B/Cast/Warren_Nightingale.jpg';
-// Ximon
+import ximonWebster from '../media/Captain_B/Cast/ximon.jpeg';
 
 // Crew
 import timWebsterCap from '../media/Captain_B/Crew/Tim Webster Preferred Headshot - Tim Webster.jpg';
@@ -46,7 +46,7 @@ import keaneBakerCap from '../media/Captain_B/Crew/Keane_Baker.jpg';
 // Chantelle Weibe
 import julaPhilipsCap from '../media/Captain_B/Crew/Julia Phillips - Julia Phillips.jpg';
 import calumPeppard from '../media/Captain_B/Crew/Calum Peppard.jpg';
-import xylaWebster from '../media/Captain_B/Crew/Xyla Webster.png';
+import xylaWebster from '../media/Captain_B/Crew/xyla.jpg';
 import davePrudenCap from '../media/Captain_B/Crew/Dave Pruden.jpg';
 
 const DaveSommerville = new Person(
@@ -125,7 +125,7 @@ const XimonWebster = new Person(
   "Ximon Webster",
   "Inigo Montoya",
   "“The cliffs of insanity” marks Ximon Webster’s debut with Cactus productions. When not performing Ximon can be found practicing his martial arts which are on full display in the show. Ximon has stepped away from theatre for the last several years to pursue his own goals, however when asked to play the legendary role of ‘Inigo Montoya’ he simply couldn’t refuse. ",
-  null
+  ximonWebster
 );
 
 export const captainBCastList = [
