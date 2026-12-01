@@ -35,8 +35,8 @@ export const CaptainB = new Show(
   "",
   "",
   "",
-  captainBCrewList, 
-  captainBCastList 
+  captainBCastList,
+  captainBCrewList 
 );
 
 const Cactus = new Show(
