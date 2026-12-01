@@ -1,7 +1,7 @@
 // Instances of Shows
 // Show One
 import Show from '../DAL/ShowModel';
-import { cactusCastList, cactusCrewList, sssjgCastList, sssjgCrewList, unresolvedCastList, unresolvedCrewList } from '../DAL/PersonList';
+import { cactusCastList, cactusCrewList, sssjgCastList, sssjgCrewList, unresolvedCastList, unresolvedCrewList, captainBCrewList, captainBCastList } from '../DAL/PersonList';
 import cactusPoster from '../media/graphics/cactus-round-graphic.png';
 import cactusAllStaff from '../media/graphics/cast.jpg';
 import sssjgPoster from '../media/graphics/poster.jpg';
@@ -9,6 +9,30 @@ import sssjgAllStaff from '../media/graphics/cast-photo.jpg';
 import unresolvedPoster from '../media/graphics/unresolved-updated.jpg';
 import sssjgPosterGimli from '../media/graphics/NewGraphicSSSJG.jpg';
 import unresolvedAllStaff from '../media/graphics/Unresolved Cast and Crew.jpg';
+
+import captainBAllStaff from '../media/Captain_B/Cast & Crew.png';
+import captainBPoster from '../media/Captain_B/Cliffnotes of Insanity LTF.png';
+
+const CaptainB = new Show(
+  "Captain Braggadocio & the Cliffnotes of Insanity",
+  // Missing the Based On portion here
+  "Adapted by Tim Webster for Cactus Theatre Co.",
+  captainBPoster,
+  captainBAllStaff,
+  "It's the story you know and love: fencing, fighting, torture, revenge, true love and miracles. Local Fringe hero Captain Braggadocio sets out to show Little Theatre Festival one of the best tales of our time, The Princess Bride in an hour or less!",
+    ["Irish Association of Manitoba", "140 Rupert Ave"],
+  [
+    "Thursday, Feb 4 - 7:30 PM",
+    "Friday, Feb 5 - 7:30 PM",
+    "Saturday, Feb 6 - 2:30 PM",
+    "Saturday, Feb 6 - 7:30 PM"
+  ],
+  "",
+  "",
+  "",
+  "",
+
+);
 
 const Cactus = new Show(
   "Cactus",

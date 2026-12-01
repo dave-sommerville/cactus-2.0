@@ -25,6 +25,199 @@ import katerinaDawson from '../media/staff/Katerina Dawson.jpg';
 import keaneBaker from '../media/staff/Keane Baker.jpg';
 import devonHemmett from '../media/staff/Devon J Hemmett.jpg';
 
+// Captain B Media
+// Cast
+import captainB from '../media/Captain_B/Cast/Captain_Braggadocio.jpg';
+import chantalBest from '../media/Captain_B/Cast/Chantal_Best.jpg';
+import madelynMcCamis from '../media/Captain_B/Cast/Madelyn_McCamis.jpg';
+import alanMacKenzie from '../media/Captain_B/Cast/Alan_MacKenzie.jpg';
+import connorDuncan from '../media/Captain_B/Cast/Connor_Duncan.jpg';
+import kristAustin from '../media/Captain_B/Cast/Krista_Austin.jpg';
+import devonHemmetCap from '../media/Captain_B/Cast/Devon_J_Hemmett.jpg';
+import georgeMcRobb from '../media/Captain_B/Cast/George_McRobb.jpg';
+import warrenNightingale from '../media/Captain_B/Cast/Warren_Nightingale.jpg';
+// Ximon
+
+// Crew
+import timWebsterCap from '../media/Captain_B/Crew/Tim Webster Preferred Headshot - Tim Webster.jpg';
+import connorHopperCap from '../media/Captain_B/Crew/Copy of Connor Hopper.jpg';
+import stephBlancheteCap from '../media/Captain_B/Crew/Steph J Blanchette.jpg';
+import keaneBakerCap from '../media/Captain_B/Crew/Keane_Baker.jpg';
+// Chantelle Weibe
+import julaPhilipsCap from '../media/Captain_B/Crew/Julia Phillips - Julia Phillips.jpg';
+import calumPeppard from '../media/Captain_B/Crew/Calum Peppard.jpg';
+import xylaWebster from '../media/Captain_B/Crew';
+import davePrudenCap from '../media/Captain_B/Crew/Dave Pruden.jpg';
+
+const DaveSommerville = new Person(
+  "Dave Sommerville",
+  "Website and Logo Designer",
+  "Dave Sommerville is a proud Winnipegger currently working as an Instructional Assistant in the Software Development program at MITT. Although only knowing Dan briefly, Dave was touched by his passion for theatre and his kind spirit. Dave has worked on a number of web projects, both personal and commissioned, and is excited to help Cactus Theatre Co with all their web needs. ", 
+  daveSommerville
+);
+
+// Captain B Instances
+// Cast
+const CaptainB = new Person(
+  "Captain Braggadocio, pirate-at-large",
+  "Host and Narrator",
+  "Captain Braggadocio’s origins are shrouded in mystery, and apparently he deliberately keeps it that way.  Depending on to whom he may be speaking and the time of day, he could be a disenfranchised farmer from Saskatchewan who took up piracy , a disguised former King of Spain who tired of making pizzas, or a displaced character from a commedia d’ell arte troupe.  Whatever the truth may be, what we know for certain is that around the turn of century the Winnipeg Fringe Theatre Festival literally found him wandering around the parking lot and since he wouldn’t leave they put him to work hosting their Outdoor Stage.  Asked to host this show, he said “As you wish” and then demanded top billing.",
+  captainB
+);
+
+const ChantalBest = new Person(
+  "Chantal Best",
+  "Jenna, the Production Assistant / Valerie / Puppeteer",
+  "Chantal made her theatre debut in 2012 at Sondfest woth Kiss the Giraffe Productions following a musical theatre class at PTE. Only in 2018 did she discover Fringe and started to join various theatre companies in their shows, including Merlyn, NKCP, Recycled Talent and Winnipeg Mennonite.She made her Fringe performance debut at the 2023 Winnipeg Fringe Festival, in Shoestring’s All I ever needed to know I learned in kindergarten. Chantal is beyond happy to be joining the cast of the prickly but pleasant Cactus Theatre Co for the Little Theatre Festival.",
+  chantalBest
+);
+
+const MadelynMcCamis = new Person(
+  "Madelyn McCamis",
+  "The Child / Puppeteer",
+  "Madelyn McCamis is excited to have her first acting part in Cactus. She has previously performed in several school plays, and played the role of German assassin in Winnipeg Mennonite Theatre’s production of The Pink Panther Strikes Again. In her free time, Madelyn loves writing, creating digital art, and playing with friends. She attends Westgate Mennonite Collegiate as a grade eight student. And she looks forward to doing more productions with the Winnipeg acting community.",
+  madelynMcCamis
+);
+
+const AlanMacKenzie = new Person(
+  "Alan MacKenzie",
+  "The Grandfather  / Miracle Max  / Impressive Clergyman /  Puppeteer",
+  "Alan MacKenzie has been dabbling on Winnipeg stages for longer than he can remember. He is a founding member of ImproVision, which just celebrated 25 years of making stuff up, performing at the Winnipeg Fringe, Edmonton Fringe, Winnipeg Comedy Festival, a few weddings and even a run of shows in Puerto Vallarta. Other acting credits include Diary of a Monster Kid (Magic Toaster Productions, Fringe 2019) and The Rocky Horror Show (Wasteland Productions, 2015)…yikes, he hasn’t done this in a while! He’s also co-written and directed several Winnipeg Fringe productions, including Macabre Tales of Horror and Macabreness.	",
+  alanMacKenzie
+);
+
+const ConnorDuncan = new Person(
+  "Connor Duncan",
+  "Westley / Dread Pirate Roberts ",
+  "Connor Duncan is excited to be performing as Westley/Dread Pirate Roberts in Cliffnotes of Insanity. Ask him about his cat whose name is also Westley! Performance and music have always been a part of Connor’s life through the Pop Punk Party and more recently through performing with Springfield Theatre Collective, previously as Audrey Two (Little Shop of Horrors) and upcoming as Shakespeare (Something Rotten).",
+  connorDuncan
+);
+
+const KristaAustin = new Person(
+  "Krista Austin",
+  "Buttercup",
+  "Krista is thrilled to be working with Cactus Theatre Co for the first time. She is excited to be back at the Little Theatre festival after playing Wendy in The Bad Daters in February 2025 (Aodhán Theatre Productions). Other recent theatre credits include Kate Minola in The Taming of the Shrew (Indifferently Reformed) at Winnipeg Fringe 2026  and Essie Schwartz in If Day (MaxQ Productions) in Winnipeg Fringe 2025. Off stage, Krista is a school counsellor and sneaks some theatre time into her day job by co-directing the middle school theatre productions.",
+  kristAustin
+);
+
+const DevonHemmetCap = new Person(
+  "Devon J Hemmett",
+  "Prince Humperdinck / Puppeteer",
+  "Devon is a teacher working in Pinawa MB with a Music & Drama Education Degree from Brandon University, He continues to practice what he teaches leading him to be in many theatrical productions across Manitoba over several years. Off the stage Devon has also assisted various music and theatrical shows in their sound/light production. Groups Devon has performed with include Pinawa Players, Interesting Theatre, Springfield Theatre Collective, RG Productions, and Tara Players. Most recently Devon was Wadsworth in Pinawa Players CLUE and is now excited to be doing his 2nd Cactus Theatre Co. production.",
+  devonHemmetCap
+);
+
+const GeorgeMcRobb = new Person(
+  "George McRobb",
+  "Vizzini /Count Rugen / Puppeteer",
+  "George McRobb is one of the founding members of ImproVision (a short-form improv troupe), so he usually makes his lines up as he goes. Let’s see if that changes tonight. As an actor, he’s appeared in Macabre Tales of Horror and Macabreness, Staff Room, A Mid-Summer Night’s Fever and more, as well as regularly working with Murder on the Menu. He once saw a ring-tailed coati.",
+  georgeMcRobb
+);
+
+const WarrenNightingale = new Person(
+  "Warren Nightingale",
+  "Fezzik / Puppeteer",
+  "Warren is thrilled to return to the stage after a 25-year hiatus in Cactus Theatre’s production of The Princess Bride. Formerly a regular performer at the Winnipeg Fringe Festival, Warren brings a lifelong passion for storytelling and the arts to the production. Beyond the stage, he has created award-winning short films and built a 32-year career in education, including the role as a Media Education Specialist at a national centre of excellence, co-founded GAME (Gaming Association of Manitoba Educators), and for the past decade as a school administrator. He’s delighted to return to his theatrical roots and share a little magic with audiences once again.",
+  warrenNightingale
+);
+
+const XimonWebster = new Person(
+  "Ximon Webster",
+  "Inigo Montoya",
+  "“The cliffs of insanity” marks Ximon Webster’s debut with Cactus productions. When not performing Ximon can be found practicing his martial arts which are on full display in the show. Ximon has stepped away from theatre for the last several years to pursue his own goals, however when asked to play the legendary role of ‘Inigo Montoya’ he simply couldn’t refuse. ",
+  null
+);
+
+export const captainBCastList = [
+  CaptainB,
+  ChantalBest,
+  MadelynMcCamis,
+  AlanMacKenzie,
+  ConnorDuncan,
+  KristaAustin,
+  DevonHemmetCap,
+  GeorgeMcRobb,
+  WarrenNightingale,
+  XimonWebster
+];
+// Crew
+const TimWebsterCap = new Person(
+  "Tim Webster",
+  "Playwright",
+ "Based on the book by William Goldman - Adapted for Staged Reading by M. Ray Robinson - Adapted by Tim Webster for Cactus Theatre Co. Despite his apparent youth, Tim has been performing for nearly fifty years, starting with the children's television show \"Follow Me\" in 1977. He moved on to stage work in 1984, and once he earned his degree in 1991 he immediately began eking out a living in a variety of ways as most theatre majors must or starve. Tim's performance career has taken him through, over, and sometimes under (!) seas of film, television, children's theatre, community theatre, dinner theatre, improvisational comedy, educational theatre, liturgical theatre, political satire, learning drama, and teaching drama. He would also like to take this opportunity to deny the completely unfounded rumour that he has had elective plastic surgery to crop his naturally-pointed ears.",
+ timWebsterCap
+);
+
+const ConnorHopperCap = new Person(
+  "Connor Hopper",
+  "Director",
+  "Connor Hopper is back! He is all over the theatre scene, working with Winnipeg Mennonite Theatre, Cactus Theatre Co, and most recently Looking Glass Theatre. When he's not on stage or behind the scenes, he's at home with his loving wife and less-than-loving cat.",
+  connorHopperCap
+);
+
+const StephBlancheteCap = new Person(
+  "Steph J Blanchette",
+  "Artistic Director",
+  "Steph is the founder of Cactus Theatre Co, created in memory of Daniel Gilmour and his play of the same name. Steph first worked with Dan on \"Italian American Reconciliation\" at Shanley Fest 2018. They also worked together with Merlyn Productions where Dan loved performing for children, especially his niece and biggest fan Madelyn. It is an honour to have Madelyn in this production and continue Daniel’s theatre legacy. Since creating Cactus Theatre Co, Steph has produced \“Cactus\” and \“The Siren Song of Stephen Jay Gould\”. She also co-produced \"Mulligan's Island\" (Winnipeg Fringe 2015), \"Once On This Island\" (Shoe In Productions 2017), and \"Audition Deficit Disorder\" (Winnipeg Fringe 2022). Other highlights are \"Weirder Thou Art\" (Winnipeg Fringe 2016, Toronto Fringe 2017), \"Your Brain On Anxiety\" (Winnipeg Fringe 2018), \"The Weight of Shame\" (An Seanchai Theatre Company 2023) and \"9 to 5 The Musical\" (RMTC Lawyers Play 2023) and assistant directing \“Pink Panther Strikes Again\” (Winnipeg Mennonite Theatre 2025).",
+  stephBlancheteCap
+);
+
+const KeaneBakerCap = new Person(
+  "Keane Baker",
+  "Assistant Stage Manager",
+  "Keane Baker has been a dedicated crew member for his high school’s musical for 4 years to help produce shows such as “Beauty and the Beast” and “Mamma Mia.” An avid “Princess Bride” fan, he is thrilled to work with Cactus Theatre co. again to help bring “Captain Braggadocio and the Cliffnotes of Insanity” to Little Theatre Festival.",
+  keaneBakerCap
+);
+
+const ChanetelleWeibe = new Person(
+  "Chantelle Wiebe",
+  "Puppets & Props",
+  "",
+  null
+);
+
+const JuliaPhilipsCap = new Person(
+  "Julia Phillips",
+  "Costumes",
+  "Julia Phillips is an incorrigible collector of crafts and hobbies, and is cursed with mindset of wondering \"How hard can it really be?\" when faced with a creative challenge. Since being drawn into the theatre world, she has headed up costumes for The Tempest (Winnipeg Fringe 2023) and Cactus (Winnipeg Fringe 2025), and had her hand in the costuming for several other productions.",
+  julaPhilipsCap
+);
+
+const CalumPeppard = new Person(
+  "Calum Peppard",
+  "Costumes",
+  "Calum is excited to be part of the crew for her 1st Cactus Theatre show. She has previously appeared at Fringe in Mother's Secret (Broken Record Productions), Lysistrata (R-G Productions), Pramkicker (An Seanchai), The Great Gatsby (Illustrium Creations), The Social, The Beginner's Guide to Suicide, Farrago, and Hamlet Chapter 2: Back in Black (Dark Horse Theatre Company) Outside of Fringe she's appeared Rattled (R-G Productions) and Towpath (An Seanchai) for The Little Theatre Festival, The Pink Panther (Winnipeg Mennonite Theatre), The Merry Wives of Windsor, Measure for Measure (both 7 Ages Productions), and The Pillars of Society (Shoestring Productions) for The Masters Playwright Festival",
+  calumPeppard
+);
+
+const XylaWebster = new Person(
+  "Xyla Webster",
+  "Fight Choreographer",
+  "Xyla is thrilled to be partnering with Cactus Theatre Co. for the first time as Combat Choreographer. With over a decade's experience in the nerdiest combat weapon sport, and even more in theatre & production in multiple roles, their adaptation of The Princess Bride's swordplay is proud to debut at the Little Theatre Festival.",
+  xylaWebster
+);
+
+const DavePrudenCap = new Person(
+  "Dave Pruden",
+  "Graphic and Publicity Designer",
+  "Graphic artist by day. Dave worked in so many Fringe Festival productions, he's lost count. Acted. Stage managed. Tech. And did the graphics for every show he was involved in. While he only worked with Dan on one show years ago, he is grateful to be part of this production that will do his memory proud. Wishes for a world filled with peace, tolerance, and plenty of parking.",
+  davePrudenCap
+);
+
+export const captainBCrewList = [
+  TimWebsterCap,
+  ConnorHopperCap,
+  StephBlancheteCap,
+  KeaneBakerCap,
+  ChanetelleWeibe,
+  JuliaPhilipsCap,
+  CalumPeppard,
+  XylaWebster,
+  DavePrudenCap,
+  DaveSommerville
+];
+
+/* Earlier Shows*/
 const EveRoss = new Person(
   "Eve Ross Moore",
   "",
@@ -175,12 +368,7 @@ const RickSherger = new Person(
   "A veteran of three community theatre groups, and appearing in three productions with Dan Gilmore, Rick is proud to have been asked to be a part of the crew for this fantastic production. Watching this group of incredible talent come together to perform Dan's words has been an amazing journey. Looking forward to the final product.",
   rickScherger
 );
-const DaveSommerville = new Person(
-  "Dave Sommerville",
-  "Website and Logo Designer",
-  "Dave Sommerville is a proud Winnipegger currently working as an Instructional Assistant in the Software Development program at MITT. Although only knowing Dan briefly, Dave was touched by his passion for theatre and his kind spirit. Dave has worked on a number of web projects, both personal and commissioned, and is excited to help Cactus Theatre Co with all their web needs. ", 
-  daveSommerville
-);
+
 
 export const cactusCastList = [
   JordanPhilips, 
