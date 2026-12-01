@@ -11,7 +11,7 @@ import sssjgPosterGimli from '../media/graphics/NewGraphicSSSJG.jpg';
 import unresolvedAllStaff from '../media/graphics/Unresolved Cast and Crew.jpg';
 
 import captainBAllStaff from '../media/Captain_B/Cast & Crew.png';
-import captainBPoster from '../media/Captain_B/Cliffnotes of Insanity LTF.png';
+import captainBPoster from '../media/Captain_B/Cliffnotes of Insanity LTF.jpg';
 
 export const CaptainB = new Show(
   "Captain Braggadocio & the Cliffnotes of Insanity",
