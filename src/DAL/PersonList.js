@@ -46,7 +46,7 @@ import keaneBakerCap from '../media/Captain_B/Crew/Keane_Baker.jpg';
 // Chantelle Weibe
 import julaPhilipsCap from '../media/Captain_B/Crew/Julia Phillips - Julia Phillips.jpg';
 import calumPeppard from '../media/Captain_B/Crew/Calum Peppard.jpg';
-import xylaWebster from '../media/Captain_B/Crew/Xyla Webster.jpg';
+import xylaWebster from '../media/Captain_B/Crew/Xyla Webster.png';
 import davePrudenCap from '../media/Captain_B/Crew/Dave Pruden.jpg';
 
 const DaveSommerville = new Person(
