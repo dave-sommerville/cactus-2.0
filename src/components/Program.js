@@ -52,8 +52,18 @@ const Program = ({ showModel, id}) => {
     <main>
       <section id={id}>
         <h2>{currentShow.title}</h2>
-        <h4>by {currentShow.author}</h4>
-
+    {currentShow.author && (
+      <h4>
+        {Array.isArray(currentShow.author)
+          ? currentShow.author.map((line, index) => (
+              <React.Fragment key={index}>
+                {line}
+                {index < currentShow.author.length - 1 && <br />}
+              </React.Fragment>
+            ))
+          : currentShow.author}
+      </h4>
+    )}
           <div className="poster border-rad">
             {currentShow && currentShow.coverPhoto ? (
               <img

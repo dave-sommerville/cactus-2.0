@@ -13,11 +13,15 @@ import unresolvedAllStaff from '../media/graphics/Unresolved Cast and Crew.jpg';
 import captainBAllStaff from '../media/Captain_B/Cast & Crew.png';
 import captainBPoster from '../media/Captain_B/Cliffnotes of Insanity LTF.png';
 
-const CaptainB = new Show(
+export const CaptainB = new Show(
   "Captain Braggadocio & the Cliffnotes of Insanity",
   // Missing the Based On portion here
-  "Adapted by Tim Webster for Cactus Theatre Co.",
-  captainBPoster,
+  [
+    "Based on the book by William Goldman",
+    "Adapted for Staged Reading by M. Ray Robinson",
+    "Adapted by Tim Webster for Cactus Theatre Co.",
+  ],
+    captainBPoster,
   captainBAllStaff,
   "It's the story you know and love: fencing, fighting, torture, revenge, true love and miracles. Local Fringe hero Captain Braggadocio sets out to show Little Theatre Festival one of the best tales of our time, The Princess Bride in an hour or less!",
     ["Irish Association of Manitoba", "140 Rupert Ave"],
@@ -31,12 +35,13 @@ const CaptainB = new Show(
   "",
   "",
   "",
-
+  captainBCrewList, 
+  captainBCastList 
 );
 
 const Cactus = new Show(
   "Cactus",
-  "Daniel Gilmour",
+  "By Daniel Gilmour",
   cactusPoster,
   cactusAllStaff,
   "When they're out of minions but a mortal needs to face their past before they die, sometimes the god of death must step in. It's just Tom's luck to both find out he's dying and to be escorted through his regrets by a surly deity who's out of practice. At least his best friend Jackie (and her trusty cactus, Angie) are coming along as emotional support. Written by Daniel Gilmour, who left the world's stage too soon. Cactus is a dark comedy about life, death, love and loss that we now perform in his memory.",
@@ -61,7 +66,7 @@ const Cactus = new Show(
 
 export const Unresolved = new Show (
   "Unresolved",
-  "Allan Turner",
+  "By Allan Turner",
   unresolvedPoster,
   unresolvedAllStaff,
   "No parent should outlive their child, but . . . what if you do? How do you cope? How do you grieve? How do you go on living? What if you can’t? What if someone’s to blame? What if that someone is . . . you? Jack and Melissa have lost their daughter, Jadyn, and their unspoken grief festers between them in a vicious cycle of shame and guilt, unassuaged by well-intentioned relatives and clergy. Don’t miss this haunting, bold new piece from local playwright Allan Turner.",
@@ -87,7 +92,7 @@ export const Unresolved = new Show (
 
 export const sssjgIrish = new Show(
   "The Siren Song of Stephen Jay Gould",
-  "Benjamin Bettenbender",
+  "By Benjamin Bettenbender",
   sssjgPoster,
   sssjgAllStaff,
   "A man lands on a woman after trying to throw himself off a bridge in a botched suicide attempt. On the quiet riverbank, as he attends to her minor injury, he learns that she too was planning to end her life over a broken heart. An argument ensues over the relative seriousness of their respective losses, the nature of existence, and the harmful effects of the essays of biologist Stephen Jay Gould. Will this unexpected collision lead each of them back to the dark place where they started, or will they start anew? ",
@@ -128,5 +133,5 @@ export const sssjgGimli = new Show(
   sssjgCrewList
 );
 
-export const currentShow = Unresolved;
-export const pastShows = [Cactus, sssjgIrish];
+export const currentShow = CaptainB;
+export const pastShows = [Cactus, sssjgIrish, Unresolved];

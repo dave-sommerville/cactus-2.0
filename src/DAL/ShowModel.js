@@ -32,7 +32,16 @@ class Show {
 
   // Setters with null-checks
   set title(val) { this.#title = val || null; }
-  set author(val) { this.#author = val || null; }
+  set author(val) {
+    if (Array.isArray(val)) {
+      const cleaned = val.filter((line) => typeof line === 'string' && line.trim() !== '');
+      this.#author = cleaned.length ? cleaned : null;
+    } else if (typeof val === 'string' && val.trim() !== '') {
+      this.#author = [val];
+    } else {
+      this.#author = null;
+    }
+  }
   set synopsis(val) { this.#synopsis = val || null; }
   set location(val) {
     if (Array.isArray(val)) {
